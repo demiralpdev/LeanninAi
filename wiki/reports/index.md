@@ -33,3 +33,4 @@
 - [weekly-2026-w46.md](./weekly-2026-w46.md) - generated 2026-11-15
 - [weekly-2026-w47.md](./weekly-2026-w47.md) - generated 2026-11-22
 - [weekly-2026-w48.md](./weekly-2026-w48.md) - generated 2026-11-29
+- [weekly-2026-w49.md](./weekly-2026-w49.md) - generated 2026-12-06
