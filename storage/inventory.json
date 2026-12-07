@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T06:51:16+00:00",
+  "updated_at": "2026-12-07T07:23:38+00:00",
   "repo_snapshot": {
     "raw": {
       "raw/anti-bot-guvenligi-ve-rate-limit.md": {
@@ -326,8 +326,8 @@
         "size": "1149"
       },
       "wiki/reports/index.md": {
-        "sha256": "b97e0074b7f6e45bab07be5366ff7a7606ceb295078fa8e5a525f15623cdd8b0",
-        "size": "2332"
+        "sha256": "4d46003364e3fbc9e4d8655d942ad4ee5c60e3603fd96c0821a6a3085bb0bafc",
+        "size": "2400"
       },
       "wiki/reports/weekly-2026-w15.md": {
         "sha256": "1f010edceaf9c6c0556084dd7391bc0046c66f219ef9b92e6acde157c13b425b",
@@ -464,6 +464,10 @@
       "wiki/reports/weekly-2026-w48.md": {
         "sha256": "6faf10fba39525a135cc35de779ebbc5ec6f90f11afad1d1c2aeb3f02817e27a",
         "size": "934"
+      },
+      "wiki/reports/weekly-2026-w49.md": {
+        "sha256": "563d96c6c46835b922ff00e46182576be0667601e3a560a137056c4af8d33f5d",
+        "size": "859"
       },
       "wiki/review/0xsteph-pentest-ai-agents.md": {
         "sha256": "ebf72e16df614d7416014104fbc138eb84da7fd18d3f77a94114c7e59e2e8ead",
@@ -59968,7 +59972,7 @@
     },
     "https://smashingmagazine.com/2026/10/is-your-organization-messing-up-ai-adoption/": {
       "content_hash": "c0eea17e30d3d14e6b81959f2ee7141fc498d0f00fd55886394033a58026738a",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/madifrontend/frontend-monitoring-the-complete-guide-to-observability-that-actually-works-57ng": {
@@ -61458,7 +61462,7 @@
     },
     "https://smashingmagazine.com/2026/10/embracing-playful-imperfection-css-random-function/": {
       "content_hash": "5db3bacfa9d5f2e323060bf74e6a8497dc4cd941b28adcac09c40a6365889b1d",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://www.joshwcomeau.com/css/interop-2027/": {
@@ -62548,7 +62552,7 @@
     },
     "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best/": {
       "content_hash": "3139789e89fa2106a6bf39c00eea05d9cc14ad6874b8020752956de17bc7cd09",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://nitter.click/AikidoSecurity/status/2113759110625906950?__galadriel=lPmlGl9id4oAd5UeBwMhlYKArHyr6lR2IDGujPwB5HV2kQ1aLoPWFd5A9sGuzNcmrp8fUso8qygmHcKTDZ8MNHWqQ3bDJcycV87xp_0VypzQLYj6O_RRHlZuQqj33oASGY2YLSoAiMjeOZN40h7Stf8AG7DPrGZbAPVKUXy36HoMudRbvwF3_r2uYNmfJMhpKzywQDM6Ab8": {
@@ -65548,7 +65552,7 @@
     },
     "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/": {
       "content_hash": "df5714a5ec4fe6c902c93991adbec1aab6f1299e90e3939c07459b30bf95c36c",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://epoyraz.github.io/nes-contra-us/": {
@@ -66673,7 +66677,7 @@
     },
     "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/": {
       "content_hash": "befc804acd4a983d992ed234c01c6b028969cd860893b798c228a6ffd58153c1",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/re-implementing-nth-child-with-modern-css/": {
@@ -67443,7 +67447,7 @@
     },
     "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/": {
       "content_hash": "b3a670540e742ddea5b0072317bbb3b82d2b3bf5a8455e7ee56dc7aef120b190",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/taming-typography-modern-css-reset/": {
@@ -67818,7 +67822,7 @@
     },
     "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/": {
       "content_hash": "8787e760783f39fe32deef48844ce412fd59ace42169af4e71d71a09495ec4b1",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/css-tricks-redesign-preview/": {
@@ -69998,7 +70002,7 @@
     },
     "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/": {
       "content_hash": "7eb75997aa24fab2a7c6d349d83c90a81ccf09a7e729afe205dadd18cde11a97",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/beyond-12-columns/": {
@@ -71823,12 +71827,12 @@
     },
     "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/": {
       "content_hash": "d8724723853838db3fd2ecccc0324906b2fe783033f2b71d391a5eb4bd28dae7",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/": {
       "content_hash": "83433a154ada25947eb20523e326b097ac40640448cd4944882e67e60791509e",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/frontend_rocks/autopsy-15-the-schema-migration-that-froze-every-open-tab-37j5": {
@@ -72983,12 +72987,12 @@
     },
     "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/": {
       "content_hash": "674a41567e862fe15fcebd5cbfa88e79f550d20802620a1435dc2fd05d1bc327",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/almanac/functions/s/scroll-state/": {
       "content_hash": "1191d4910b07a2bf1c9676bbb730105865707f8f1660c729d128ef831eab23f6",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/SABINOGAMESPONTOCOM/honeypot-detector": {
@@ -74123,12 +74127,12 @@
     },
     "https://css-tricks.com/using-frontend-fallbacks/": {
       "content_hash": "15a61c9e5964e5bc617775a16f9ded9e07edc82e1ac9ac142dbc048cad7405a0",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/dev-material-archive/": {
       "content_hash": "f10263d527e6a38e02af313acf1c23547a6af07aabc4b21b5b5925c0262294b5",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/jimmy_fa_df2a6d4a40947e2a/building-a-deterministic-multi-axis-personality-scoring-engine-and-svg-radar-chart-in-typescript-4h5l": {
@@ -74888,12 +74892,12 @@
     },
     "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/": {
       "content_hash": "8a0a7bf63045b5ba7d0c5ab91e3b54aa059f9fe14e811b5d1e3c111655215178",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/css-style-queries-as-conditional-modifiers/": {
       "content_hash": "974c230964ddeedfd0019e6c1b0eaf1c62b213a416803009a2e7498f317438d0",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://defang.io/blog/post/security-incident-november-2026/": {
@@ -76073,7 +76077,7 @@
     },
     "https://css-tricks.com/using-light-dark-without-getting-caught-out/": {
       "content_hash": "dbfa157e25d4961b4104fba46ec1ef1d6d345dd0a4acb44f937f65774e3a46e2",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/webbrain-one/webbrain": {
@@ -76493,22 +76497,22 @@
     },
     "https://github.com/teamfox9535/kaspersky-internet-security-2026": {
       "content_hash": "0cc2fc2d61d9f512fc6f8cddc16b34478db0811bdcc62a31574f66fd329f0d84",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/ZainabMoreira/burp-suite-pro-2026": {
       "content_hash": "e18d5c8963aab1601672072fe4a8a9063bb3f069351cde5c646ec2fd6adc7743",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/sdklabserver/keeper-security-business": {
       "content_hash": "58a12fa7d0923ce7fc85ed00a56ac880809c2ee9ac32bedb5fe23bdf3a72def7",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/quietforge1992/nmap-7-pro": {
       "content_hash": "850100a640d6358ef62258c6ceaad497b7c74e053e43b7e68b1b6e8c10f6cb53",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/leonardorafael/hands-on-with-beer-css-modular-version-4lfm": {
@@ -76848,17 +76852,17 @@
     },
     "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/": {
       "content_hash": "7f873e09431411f90cc456b263a5e545794d046eecae2acaa44546dc9f66f011",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/": {
       "content_hash": "7f9d23087bb4786a254f7531839e587fe9c9e1a73ba57f4975a07e19e086a1e1",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/css-timeline-scope-multiple-carousels/": {
       "content_hash": "1e899faff9da38baf3e98331ba3d57a6735ada08a436f557b3512ec00787e007",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://www.hetzner.com/ai/inference-api/": {
@@ -76878,12 +76882,12 @@
     },
     "https://github.com/CybeDefend/cybedefend": {
       "content_hash": "74997ff72c2da3ba8c3b24023cf355dcd7af29f427c0116338ae1e685bc35bc8",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/uxpilot-ai/frontend-design-skill": {
       "content_hash": "715159b0b62cccfb956e8866c3dd1c7430fe9a41efb61d7032ea68750e546b5f",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:24+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f": {
@@ -77248,12 +77252,12 @@
     },
     "https://css-tricks.com/expanded-font-fallbacks/": {
       "content_hash": "a23c93239370992b8f26aa2733a4b805e1fa178d04192e70d6594e95af7790db",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://css-tricks.com/almanac/functions/a/alpha/": {
       "content_hash": "e1985150f2d72011557dee8ca203b1ecd796e40f54864baee9ded5a04cf6b248",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://marcarea.com/weblog/2026/11/04/ai-and-me": {
@@ -77273,12 +77277,12 @@
     },
     "https://github.com/0xjohnnydev/macbox-gdk": {
       "content_hash": "334a3d177358e409e75b2f05f87ec1f47567640db98d70694b11267b1db2987b",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://github.com/PrivateInverter/ComfyUI": {
       "content_hash": "45bd4ba018999ad0b565c17e52cca4993e7a45a9bc2d30df86b5cc01610861b3",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
+      "last_seen_at": "2026-12-07T07:15:24+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/the_inexperience_dev_/my-ads-were-the-slowest-thing-on-my-site-mobile-lighthouse-35-98-without-removing-them-2km2": {
@@ -77633,7 +77637,7 @@
     },
     "https://css-tricks.com/almanac/functions/t/translate3d/": {
       "content_hash": "6984f64a1b744da8d3725e09b0be0983f74b1515a2155ef69ed5a806f7ce67b2",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://newrepublic.com/post/218557/nvidia-lawyer-confirms-trump-deal-cut-chips-sales": {
@@ -77657,9 +77661,9 @@
       "last_status": "rejected_quality"
     },
     "https://github.com/hyscaler/HyScribe": {
-      "content_hash": "a93a398caf3c089b8c2ada0bfebc609f8b5d7d30b5cfcfe32bcaaec468bcdddc",
-      "last_seen_at": "2026-12-06T06:44:23+00:00",
-      "last_status": "skipped_unchanged"
+      "content_hash": "f0ea24261f4995f7509ce081422f28a1b7b9920b9588de60606b652969dc4356",
+      "last_seen_at": "2026-12-07T07:15:18+00:00",
+      "last_status": "rejected_quality"
     },
     "https://dev.to/gotoolsonline/what-an-svg-optimizer-actually-removes-and-when-to-tell-it-not-to-3ip1": {
       "content_hash": "ad80e961c270a147f0e4e85ec1202689c977721583b283b3adaac4dc88469d96",
@@ -78038,7 +78042,7 @@
     },
     "https://css-tricks.com/css-text-overflow-strings/": {
       "content_hash": "deeba0f8469e2ec60418d012e1f21602d13406510698184f373f16bffb4b8f13",
-      "last_seen_at": "2026-12-06T06:51:10+00:00",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "skipped_unchanged"
     },
     "https://dev.to/paidaxing/how-open-graph-preview-cards-make-or-break-click-throughs-in-whatsapp-line-and-imessage-5916": {
@@ -78369,6 +78373,406 @@
     "https://ghollbeck.github.io/claude-coke-blog/": {
       "content_hash": "529d033d5230aaaa0805066bbb7bcbe13ca3b204ce5c477628a0e72ea21261ba",
       "last_seen_at": "2026-12-06T06:51:16+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://github.com/Mingo07-dev/Clean_your_phone": {
+      "content_hash": "d400f7cc8d954c3072a529f3d29d18126e7b35c7856832efeeaa2ff81212a79f",
+      "last_seen_at": "2026-12-07T07:15:24+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/joeystark9527/keeping-whisper-timestamps-aligned-in-a-browser-transcription-worker-1334": {
+      "content_hash": "c227d2dd244cba94eecc49007880a19c45381884c323258fbd9d51ae99d790b5",
+      "last_seen_at": "2026-12-07T07:15:30+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/_51ee1eb43c69b895ccefdd/embedding-scratch-projects-on-your-own-site-keyboard-focus-fullscreen-and-embeds-that-die-4j2c": {
+      "content_hash": "06fa0f4a231c855a14f0bbc715986c36396ec4e2485963ee36a33763aaedb4a2",
+      "last_seen_at": "2026-12-07T07:15:36+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/_071e14bd8f81496b0315b/converting-srt-to-webvtt-subtitles-in-10-lines-of-browser-javascript-and-3-edge-cases-to-watch-4kc6": {
+      "content_hash": "7e9b633c8e509e68ffca99e938a112fff1ce3ed7fb38bebb66ceb827c6aa7940",
+      "last_seen_at": "2026-12-07T07:15:44+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/johnny_elon_cdb4568f17281/building-a-60fps-browser-local-webgl2-film-darkroom-3d-lut-studio-aces-13-mit-agx-41p7": {
+      "content_hash": "fe15e4e3badd50d77d36e5bb0b562bf7394f79485373e3f92aede7772147a2c3",
+      "last_seen_at": "2026-12-07T07:15:50+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/fonthubs/your-canvas-charts-are-using-the-wrong-font-until-it-loads-bi6": {
+      "content_hash": "acf2a4058771f54ec144fec8cdb6d09e9ed414982cc7fb8e7913f0f131f35eb6",
+      "last_seen_at": "2026-12-07T07:15:56+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/johnny_elon_cdb4568f17281/building-a-60fps-browser-local-webgl2-film-darkroom-3d-lut-studio-aces-13-mit-agx-4360": {
+      "content_hash": "fe15e4e3badd50d77d36e5bb0b562bf7394f79485373e3f92aede7772147a2c3",
+      "last_seen_at": "2026-12-07T07:16:03+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/babycat/when-two-admin-filters-are-active-the-empty-state-should-say-which-ones-200k": {
+      "content_hash": "30669fbff64f723e2c51df25a2e10de73cea34a230aa6e7d84a6a8faf99733b1",
+      "last_seen_at": "2026-12-07T07:16:09+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/ahmedhegery/stop-taking-screenshots-connect-figma-mcp-to-your-ai-coding-agent-in-3-steps-108m": {
+      "content_hash": "a3218901aa8c29ea77ae30a4aa3beb42f2a4ee1f6c7b0a0d1928f66323ce16ee",
+      "last_seen_at": "2026-12-07T07:16:15+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/isla_thomas/building-a-custom-desk-configurator-with-javascript-1h19": {
+      "content_hash": "dd98bed62c55a0204e37edd81d4ebb7da413e1575cb6533a28cf0251c3ced6dc",
+      "last_seen_at": "2026-12-07T07:16:21+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/nima_pakyari_99d0f3bd94e3/i-built-a-small-app-for-the-things-im-teaching-myself-1cm8": {
+      "content_hash": "a81756cbc6f4ca6bf6385e2e3b05dbb72f67d4e17bbfe44296a35d5b3752c818",
+      "last_seen_at": "2026-12-07T07:16:28+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho": {
+      "content_hash": "56f820f406997332f622f3cd9085779c917b8d794b7dd80ce7366b1be1e7d177",
+      "last_seen_at": "2026-12-07T07:16:34+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/mohammad_ameer_14187c9916/i-built-a-free-in-browser-browserstack-live-alternative-iphone-18-galaxy-s26-z-fold-8-matrix-4x-mek": {
+      "content_hash": "c1444e53b394df853a4e8b4b68cd9e7d07eed64a76b1dfc0c716cb05395886b3",
+      "last_seen_at": "2026-12-07T07:16:40+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/syed_anzar/what-actually-happens-when-an-ai-agent-plans-your-code-the-react-loop-state-management-and-why-1100": {
+      "content_hash": "4f076bf092603ec0a250cc0db0fbb657afdf52350230dc298470318b891d15e6",
+      "last_seen_at": "2026-12-07T07:16:46+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/attilaalbert/ai-coding-tools-wrote-the-list-page-and-react-crashes-with-cannot-read-properties-of-undefined-c5b": {
+      "content_hash": "55ac801ff381ce24a84cadcf5b918289635f430f5c89926a4d52794774dc8f55",
+      "last_seen_at": "2026-12-07T07:16:52+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/practicaldevblog/framer-motion-tutorial-animate-a-real-react-shop-list-44fd": {
+      "content_hash": "770054de81b30ff5aa3f94da7957e51428d9b7eba9e0f9c0b515dd792b42d8db",
+      "last_seen_at": "2026-12-07T07:16:59+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/promptedsite/crafting-precise-ai-design-prompts-for-bolt-applications-48e6": {
+      "content_hash": "0712c73d855f39a547188a4e411da43cc6d464880d981b4bf080fffa854e86fa",
+      "last_seen_at": "2026-12-07T07:17:05+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/worldeye_app/map-teardown-order-in-spas-the-bug-that-crashed-our-pricing-page-3lp7": {
+      "content_hash": "d8b04ae7af7c8550348dcba2357a6b1dfaad08c8f4d6312319b74b512585bbee",
+      "last_seen_at": "2026-12-07T07:17:11+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/markus_delossantos_4f2ae/prerender-returning-empty-or-partially-rendered-pages-causes-and-fixes-498g": {
+      "content_hash": "555df4cab9d0afe2e34a26690ce18a5a35bd5574ed23c3e38c938ed263947998",
+      "last_seen_at": "2026-12-07T07:17:17+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/jessica_99/convert-prices-in-react-router-v7-remix-loaders-with-the-right-cache-headers-ihe": {
+      "content_hash": "af4ab6ea73e6f8523fa73f6c823957681b08fb4d8ffbdf4f63e2dbbe51725b45",
+      "last_seen_at": "2026-12-07T07:17:24+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/gopigugan/how-i-keep-llm-costs-under-control-without-cutting-corners-by-gopi-gugan-17hd": {
+      "content_hash": "36f01dea1e4d945c3252dd01368359de87fe2792a316eefd2e8ec9d2962ff263",
+      "last_seen_at": "2026-12-07T07:17:30+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/ken_2234/surviving-sse-drops-keeping-openbot-agent-turns-intact-41nn": {
+      "content_hash": "c5aa797a85ffe16dfc796300022a05864e09702feb13d591afdee5a3cdd8429b",
+      "last_seen_at": "2026-12-07T07:17:36+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/posttender/how-i-built-a-reverse-auction-marketplace-for-local-services-matching-one-request-to-nearby-1h61": {
+      "content_hash": "ebb317644703a0cb9289e3d8ffa76d1af10f0484d261d05d9eea122831eaecd2",
+      "last_seen_at": "2026-12-07T07:17:42+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/xerographerfonts/use-xero-emoji-in-react-vue-and-tailwind-with-iconify-3cmm": {
+      "content_hash": "e0baebb62be15eefa0ecfccce41c1543a6a36c762a772cc9d6b5e20e79c212ee",
+      "last_seen_at": "2026-12-07T07:17:49+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/svgicons/one-svg-icon-collection-three-sidebars-in-react-vue-and-svelte-bj5": {
+      "content_hash": "f4db4a8854b147b99bf1d98be4aa2977eba28a511bade794824a0fa87da39b92",
+      "last_seen_at": "2026-12-07T07:17:55+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci": {
+      "content_hash": "d3ae1a825790409842f4a5933ebc4824a9a0854f98b53f14049e33656e4dab29",
+      "last_seen_at": "2026-12-07T07:18:01+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/hawkmill/only-one-of-the-five-app-stores-i-cover-fights-back-its-apple-gkn": {
+      "content_hash": "d9f5f449adfb07bfb8470ca804163aa1517b5ad2cabb05ffe345b51f663f87e9",
+      "last_seen_at": "2026-12-07T07:18:07+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/lokakspra/why-model-size-vram-fails-for-local-llms-plus-an-open-source-gguf-footprint-dataset-3004": {
+      "content_hash": "9cf25688e4d7e219f58a4ee17d2951b2bb22f56fbab4fac382d4c210558338bb",
+      "last_seen_at": "2026-12-07T07:18:14+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/saman-webdev/two-bugs-i-found-in-my-own-csv-download-excel-showed-zoe-as-zoa-27ef": {
+      "content_hash": "a2991805e3d99e2342690974ddb16b8a22f0d549ccc282e463d058b07e863943",
+      "last_seen_at": "2026-12-07T07:18:20+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/polydraft/your-vibe-coded-site-took-the-payment-i-wrote-a-webhook-checker-3j7f": {
+      "content_hash": "eefb1cab78523adfbea23c2df3e41ec0ea01adadc637b8781cd4496f8bf0f808",
+      "last_seen_at": "2026-12-07T07:18:26+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/qinjiexu2/5-international-address-edge-cases-that-quietly-break-checkout-forms-50o1": {
+      "content_hash": "62306726cf8765ac3eddd044839adff47eb8a78fecd1737049f73bca27853e43",
+      "last_seen_at": "2026-12-07T07:18:32+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/lxhsoluto-star/building-a-live-vocal-range-pitch-to-note-detector-in-web-audio-without-false-highs-4h82": {
+      "content_hash": "2bb234a03f150445cf86e2c41c4c3745041a09bac4a9ed6f328f7e1fee6e0332",
+      "last_seen_at": "2026-12-07T07:18:39+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/harryagustiana/the-10-minute-forensic-freeze-capturing-production-incident-evidence-before-you-restart-1a68": {
+      "content_hash": "1fed7baa147289cc7f1c37cf1dc6897151ebd45c48df8fd0b2376d0f9ef288c3",
+      "last_seen_at": "2026-12-07T07:18:45+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/sarathkavuru/376-of-1533-ai-tool-sites-write-robotstxt-rules-for-chatgpt-user-openai-says-those-rules-may-not-4hoe": {
+      "content_hash": "915244b422fe0d0a307eccce396008dc2af25773ac615472a606e22f1357b6b9",
+      "last_seen_at": "2026-12-07T07:18:51+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/lifevor/color-math-in-the-browser-ciede2000-cmyk-ink-limits-and-floyd-steinberg-dithering-in-typescript-2md0": {
+      "content_hash": "1f180372c4954c5b6557eb638b754593353eccc942be18e9fcbf71d69f8d1442",
+      "last_seen_at": "2026-12-07T07:18:57+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/usamaejaz/privacy-policy-for-a-blog-what-10-common-embeds-load-before-anyone-clicks-3dfc": {
+      "content_hash": "df9dc1c87f7cdca15bfeb966fd25dc60979b4ce89a7b08e1082289ecba9565bd",
+      "last_seen_at": "2026-12-07T07:19:04+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/yangkai/the-claudemd-that-actually-works-a-field-tested-structure-for-astro-and-nextjs-projects-2118": {
+      "content_hash": "1ce7c8cbb09f0388c46a3542788daa99ced5f54c6e666238f3d72d306ca21525",
+      "last_seen_at": "2026-12-07T07:19:10+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/gnomeman4201/manufactured-developer-credibility-revisiting-my-github-account-farm-investigation-4i0": {
+      "content_hash": "fc54fd15e953cd936ab435f280ba3f4e1e55e94b22772310d91422cc496c9a65",
+      "last_seen_at": "2026-12-07T07:19:16+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/william_lao_2019/your-encrypted-ssh-key-still-tells-everyone-who-it-is-1gli": {
+      "content_hash": "02d8f26cfc39bec368b2ac01667b6e5d114cdbe58060838a3d36c49553583218",
+      "last_seen_at": "2026-12-07T07:19:22+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/aiengfoundry/preventing-sql-injection-in-ai-generated-sql-4nae": {
+      "content_hash": "0e2974c7b06a792579fa673e9738a9be80376f88f7511c6b24ca9f044ded86a8",
+      "last_seen_at": "2026-12-07T07:19:29+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/mayoneze20/held-by-luck-then-by-design-what-the-trap-pack-taught-our-inbox-agent-3152": {
+      "content_hash": "ad22bf65c0eae85fb27d55b2ad1831680130b8c563140cef7bbe4accef503346",
+      "last_seen_at": "2026-12-07T07:19:35+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/seshikanthguduri/the-nsa-said-hurry-so-i-built-the-inventory-first-5feg": {
+      "content_hash": "5891cf4a8ea10db0c8757132d2a3108384e5eb9ee0a7670100fba0564bc9d13e",
+      "last_seen_at": "2026-12-07T07:19:41+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/vanshaj1999/i-checked-the-big-australian-sites-to-see-who-has-quantum-safe-encryption-22hd": {
+      "content_hash": "f9f4638b230179cb19f119de1ebc704c1b09dc01ba9ff3544e1c0b1148bd7ca4",
+      "last_seen_at": "2026-12-07T07:19:47+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/shipstackai/md5-vs-blake2b-vs-sha-256-on-10000-files-the-same-benchmark-gave-me-the-opposite-answer-4h4n": {
+      "content_hash": "8cb8f64ee7bc025f90eeb33925ccca5a3f5367bc7431ab396f67d749bb1621f4",
+      "last_seen_at": "2026-12-07T07:19:54+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/eric_culus/lovable-can-now-rewrite-your-git-history-what-that-does-to-your-repo-o2l": {
+      "content_hash": "942edaab52cf0521416d160f0a5f34afa522751b031ec6bf263542305cb8a977",
+      "last_seen_at": "2026-12-07T07:20:00+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/phantomvps/securing-rdp-on-windows-server-firewall-scope-lockout-policy-nla-and-event-logs-5aaa": {
+      "content_hash": "c5952e18afa0c694d7ecee92204b6c3dca7baf9cc7f3bda8d53f00f872f830de",
+      "last_seen_at": "2026-12-07T07:20:06+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/javier_ee5cb8a318b2596536/python-for-cybersecurity-console-input-and-output-3277": {
+      "content_hash": "bfe00e0eca99b256367b487a61198489421933004da3c3c2bbe42f23f945dcb3",
+      "last_seen_at": "2026-12-07T07:20:12+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/remojansen/measuring-ai-agent-readiness-in-a-typescript-codebase-280f": {
+      "content_hash": "f537fe8f966d0d5cc19eb6f5616c0b179188e0d55239378239653cfb4ef24b39",
+      "last_seen_at": "2026-12-07T07:20:18+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/sangg_tranhuynh_60c290fc9/run-a-bun-typescript-discord-bot-with-bunsqlite-247-for-free-zero-build-step-1ida": {
+      "content_hash": "97efdfc54ec19774822afe9e1c130193db2ec870ecd96bf9f56cade207b8ca21",
+      "last_seen_at": "2026-12-07T07:20:25+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/usoftglobal/modeling-2026-stripe-paypal-shopify-payment-fees-fx-spreads-pod-margins-in-typescript-53i7": {
+      "content_hash": "f4cd3e3e2cbb2383100eac6f75ba3ea120487e71b9f09e5c488bc86da1a53e53",
+      "last_seen_at": "2026-12-07T07:20:31+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/practicaldevblog/expo-tutorial-build-a-real-react-native-shop-orders-app-594": {
+      "content_hash": "d3e0370a41d23aabbd56eaa6fae649e3823a99a51e7870c5ec01d685de47fc95",
+      "last_seen_at": "2026-12-07T07:20:37+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/xgbtxy/four-stateless-x402-v2-mcp-servers-on-cloudflare-workers-http-402-paywalls-edge-compaction-and-1ap0": {
+      "content_hash": "368efe13ca7ae013ee1b7dc6343f10b9e499c7e1868fc28f012a4e66cc1c5dd0",
+      "last_seen_at": "2026-12-07T07:20:43+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/usoftglobal/modeling-2026-cloud-vps-egress-bandwidth-overage-gpu-cloud-tco-in-typescript-2o30": {
+      "content_hash": "426678f8feab7fa228acfcbc63fcf7f9c7e1b5dfa75f878c2303f00748d2580c",
+      "last_seen_at": "2026-12-07T07:20:50+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/stevenzhang/designing-idempotent-webhook-fulfillment-pipelines-for-high-concurrency-digital-platforms-1ghp": {
+      "content_hash": "21706d7e467ccd14495f7ccba313b388ef496989a684ccfe1acafb7d73f62e4e",
+      "last_seen_at": "2026-12-07T07:20:56+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/yunseokseo/designing-cursor-rules-and-a-claudemd-that-actually-change-what-the-agent-writes-1mpe": {
+      "content_hash": "eceaf8cae191074efbdb99c95896b3611102de339b85deaef237af8ae625fcac",
+      "last_seen_at": "2026-12-07T07:21:02+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/aweineverdie7/modeling-break-even-crossovers-in-2026-payment-stacks-lemon-squeezy-vs-paddle-etsy-vs-shopify-2ld2": {
+      "content_hash": "605f14bf6f26214baa7b30d4adede852f7fb7053936f08b38a692c4aba7d1fef",
+      "last_seen_at": "2026-12-07T07:21:08+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/usoftglobal/modeling-hidden-b2b-saas-costs-in-typescript-seat-bucket-step-functions-contact-tier-inflation--3mgb": {
+      "content_hash": "67ac5a5432f83cf1c8f6551fa334087b2232f23493aceb61956903bac168fb68",
+      "last_seen_at": "2026-12-07T07:21:15+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/yunseokseo/the-boring-90-of-an-ai-saas-in-nextjs-streaming-route-handlers-a-usage-ledger-and-stripe-3cjm": {
+      "content_hash": "283597a2feb712ce45820d68c4e90963d3439f4794b2c087200601d351966768",
+      "last_seen_at": "2026-12-07T07:21:21+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/moataseem/technical-seo-in-nextjs-app-router-a-production-guide-47kd": {
+      "content_hash": "1ccba7627ed13a10f6fb71c3b5f7b9c4f13a939797f0c7d3af700a3ceb75c862",
+      "last_seen_at": "2026-12-07T07:21:27+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/scalpanalysis/architecting-a-4-angle-barber-proportion-receding-hairline-simulator-in-nextjs-15-fixing-30-51om": {
+      "content_hash": "6a3d7006bfa929a978664d571d4389aac7287fcf353b1a9e7dc59d6f761a90f5",
+      "last_seen_at": "2026-12-07T07:21:34+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/attilaalbert/ai-coding-tools-wrote-the-page-and-react-says-hydration-failed-because-the-server-rendered-html-18mm": {
+      "content_hash": "d524cbe5e3fa0d34413fa5bc1cb83cc12743e2a56b1a7aca39ed1a9c9617fa7a",
+      "last_seen_at": "2026-12-07T07:21:40+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/alanbabychan/built-an-open-source-secret-santa-app-using-nextjs-and-supabase-2887": {
+      "content_hash": "8d75eeee4bfa70f1bc8106fffe8ab9a17ccce658a21b157f37d53da1e8454a4b",
+      "last_seen_at": "2026-12-07T07:21:46+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/merajahmed_11/nextjs-vs-wordpress-which-is-better-for-your-business-website-278i": {
+      "content_hash": "a4e95a015312a0bea66025f3f1c8cae47c8d7d99cddadd17ad76382c7480b97f",
+      "last_seen_at": "2026-12-07T07:21:52+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/manhminno/a-zero-dependency-scanner-for-api-routes-that-forget-to-check-who-is-calling-and-what-five-31oa": {
+      "content_hash": "e794b6d257641febb9db10aa1460fc6b32421623c373caa19bdb65a9a44b0470",
+      "last_seen_at": "2026-12-07T07:21:58+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/programmerkr/why-single-agent-chatbots-fail-founders-so-we-built-an-8-officer-ai-boardroom-architecture-1d3p": {
+      "content_hash": "79273e9c28c05e0e4d3f3cc9db17733335022811fa6895f432781f416af2d0f0",
+      "last_seen_at": "2026-12-07T07:22:05+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/bzucker4/stop-building-a-new-page-for-every-ai-generator-make-it-one-route-and-a-registry-2hj": {
+      "content_hash": "b729f57aa06fca3ce28f38d5a0af70570bda2984aa78629a861514e172fe7880",
+      "last_seen_at": "2026-12-07T07:22:11+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/ameliawb/seed-protocol-turning-an-nft-artwork-into-a-living-community-archive-with-payload-nextjs-and-5h94": {
+      "content_hash": "82feb48dc13447a09bea04e04d0c9b544b16b7ed48b0b1cd8f363d6e86fd3560",
+      "last_seen_at": "2026-12-07T07:22:17+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/scrollsonar/how-we-rank-whats-trending-on-tiktok-this-week-without-spending-extra-api-calls-per-niche-516m": {
+      "content_hash": "c7fea9de7165c4b38a984914e62f57c32b7ccda9bf1ba255693ba5473d44bc12",
+      "last_seen_at": "2026-12-07T07:22:23+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l": {
+      "content_hash": "514e00d9393436ec33f0c4c067322bb66a8618b5319ac2b3b11d874269487cba",
+      "last_seen_at": "2026-12-07T07:22:30+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/rakshitahooda/i-thought-sign-language-ai-just-reads-hands-the-short-clips-proved-me-wrong-g0i": {
+      "content_hash": "7d6365a6e40f6c0ad67dd61d38b7aa12252c90712d05155a8fcf3c765225181f",
+      "last_seen_at": "2026-12-07T07:22:36+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/auditsatchel/keep-screen-reader-evidence-and-retests-under-one-finding-id-4c4p": {
+      "content_hash": "cb341377e59ce9c463ecdd6957727e9d5db5d72f3d843681f2293d912ab0c022",
+      "last_seen_at": "2026-12-07T07:22:42+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/abduraman_umerov/auditing-epub-3-eu-accessibility-act-eaa-amazon-kdps-015mb-fee-locally-in-one-html-file-5cho": {
+      "content_hash": "c187b5e30c77c606aa86f042326e6a0c7746d79334be1883a1d2c9b656c596bb",
+      "last_seen_at": "2026-12-07T07:22:48+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/sebastianclavijo/wick-ag-lens-goes-headless-real-time-a11y-via-cli-mcp-server-agent-skill-starring-25oj": {
+      "content_hash": "058df73dd51e6662706810139eff4e44bb9d93555c94d66dd9da264c455507fa",
+      "last_seen_at": "2026-12-07T07:22:55+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/andrzej_stacherski/a-particle-field-that-forms-any-svg-shape-in-one-web-component-22pi": {
+      "content_hash": "1d101ca884acaef3be7a66c47bfed13f56df707bb98cfd47d601ee9a3305e698",
+      "last_seen_at": "2026-12-07T07:23:01+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/sourcecodespain/ai-writes-your-ui-now-nothing-checks-it-57n1": {
+      "content_hash": "c440f9764407e6170fee28d22b731c179d4c4da9d8b79af8f72b632f3c4ce824",
+      "last_seen_at": "2026-12-07T07:23:07+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/leobaniak/html-in-canvas-ships-in-chrome-157-and-the-canvas-finally-holds-real-markup-1kcl": {
+      "content_hash": "3827c8c4ad1556ce2254bb5a520b4d9ac9afc25e336d93ffa8b99174444ec0b8",
+      "last_seen_at": "2026-12-07T07:23:13+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/uixmat/faster-charts-from-the-community-1838": {
+      "content_hash": "1affe723311da88cc099f2b4bebe0347c5aa2dbe4be04f5e4a74e9f46e767ff5",
+      "last_seen_at": "2026-12-07T07:23:19+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/fitabtal/shipping-an-app-in-arabic-and-english-what-rtl-actually-costs-and-why-i-optimised-set-logging-jhc": {
+      "content_hash": "c1b174cde947e88bd93dae0f4702bbae0fbd487a3fce08600fe069483cf9761e",
+      "last_seen_at": "2026-12-07T07:23:26+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/designden_solutions_89070/your-contact-form-is-a-keyboard-test-we-audited-ours-attribute-by-attribute-4cm7": {
+      "content_hash": "20e05b67ef3a9e1badc62c02619e10f2ef3a4331b62e808e09dd0279836bf423",
+      "last_seen_at": "2026-12-07T07:23:32+00:00",
+      "last_status": "rejected_quality"
+    },
+    "https://dev.to/andrzej_stacherski/an-svg-laptop-with-a-scrolling-website-screenshot-in-one-web-component-3fef": {
+      "content_hash": "efb43da4cb6546af403aa90e760e1c13bef2b4fd96520cca74d893b197162ef9",
+      "last_seen_at": "2026-12-07T07:23:38+00:00",
       "last_status": "rejected_quality"
     }
   },
