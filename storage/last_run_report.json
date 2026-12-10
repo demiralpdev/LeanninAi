@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "started_at": "2026-12-09T10:34:09+00:00",
+  "started_at": "2026-12-10T13:51:40+00:00",
   "dry_run": false,
   "snapshot_delta": {
     "raw_changed": 0,
     "wiki_changed": 0
   },
   "stats": {
-    "collected": 114,
-    "skipped_unchanged": 31,
+    "collected": 96,
+    "skipped_unchanged": 18,
     "skipped_duplicate": 0,
-    "rejected_quality": 83,
+    "rejected_quality": 78,
     "drafted": 0,
     "errors": 0
   },
@@ -59,6 +59,6 @@
     "generated": false,
     "reason": "not_scheduled_day",
     "run_day_of_week": 6,
-    "today_weekday": 2
+    "today_weekday": 3
   }
 }
